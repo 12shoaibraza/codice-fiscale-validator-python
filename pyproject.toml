@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codice-fiscale-validator-python"
+version = "0.1.0"
+description = "Validate an Italian codice fiscale: structure, check character, and the birth date and sex it encodes."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["codice-fiscale", "italy", "id-verification", "kyc", "tax-id", "validation", "checksum"]
+
+[project.scripts]
+codice-fiscale = "codice_fiscale.__main__:main"
+
+[tool.setuptools]
+packages = ["codice_fiscale"]
